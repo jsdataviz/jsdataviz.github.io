@@ -13,6 +13,7 @@ export function ridersYearlyChart(groupedYearlyData, width) {
       legend: true,
       domain: Object.keys(raceColors),
       range: Object.values(raceColors),
+      tickFormat: d => `${d} miles`,
     },
     y: { grid: true, label: "Riders", nice: true },
     x: { type: "band" , label: null,},

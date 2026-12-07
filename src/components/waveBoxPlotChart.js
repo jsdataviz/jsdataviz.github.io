@@ -7,7 +7,7 @@ export function waveBoxPlotChart(data, width, {
   categoryDomain,
   categoryTickFormat,
   value = "ride_time_finish_decimal",
-  valueLabel = "Ride Time (hours)",
+  valueLabel = "Ride time (hours)",
   centerOnZero = false,
   marginLeft = 50,
   highlightData = [],

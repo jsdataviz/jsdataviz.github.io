@@ -8,12 +8,13 @@ export function femaleRidersTotalsChart(groupedFemaleData, width) {
     height: width * barChartHeightRatio,
     marginLeft: 50,
     marginTop: 25,
-    y: { grid: true, label: "Female Riders" },
-    x: { label: "Ride Year", type: "band" },
+    y: { grid: true, label: "Female riders" },
+    x: { label: "Ride year", type: "band" },
     color: {
       legend: true,
       domain: Object.keys(raceColors),
       range: Object.values(raceColors),
+      tickFormat: d => `${d} miles`,
     },
     marks: [
       Plot.barY(groupedFemaleData, {

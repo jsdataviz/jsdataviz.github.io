@@ -65,7 +65,7 @@ export function waveMigrationHeatmap(data, width) {
     marginLeft: 90,
     marginTop: 10,
     marginBottom: 40,
-    x: { domain: WAVES, label: "Actual wave started" },
+    x: { domain: WAVES, label: "Actual start wave" },
     y: { domain: WAVES, label: "Assigned wave" },
     marks: [
       // `fill`/`textFill` hold literal CSS colour strings, not data values -

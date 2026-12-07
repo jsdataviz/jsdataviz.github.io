@@ -17,8 +17,8 @@ export function raceSimGraph(data, width) {
     width: width,
     height: heightRatio * width + (mobile ? marginBottom - 30 : 0),
     marginBottom,
-    y: { grid: true, label: "Number of Riders", domain: [0, 3500] },
-    x: { domain: withRestStops, type: "band", label: "Distance (Miles)", tickRotate: mobile ? -45 : 0 },
+    y: { grid: true, label: "Number of riders", domain: [0, 3500] },
+    x: { domain: withRestStops, type: "band", label: "Distance (miles)", tickRotate: mobile ? -45 : 0 },
     color: { legend: true },
     marks: [
       Plot.barY(data.filter(d => d.type != "total_riders"), {

@@ -3,6 +3,9 @@
 theme: "air"
 toc: false
 sidebar: false
+title: RideLondon Wrap-up
+description: With RideLondon officially cancelled, let's dig into the data to see what happened and how we got here.
+image: ride_london_preview.png
 ---
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

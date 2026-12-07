@@ -27,7 +27,8 @@ export function formatRaceTime(timeDecimal) {
 // Shared start_tod parse/format - used anywhere a "You started at ..." tip
 // needs to turn the raw "2024-05-26 06:12:34" timestamp into a clock time.
 export const parseStartTod = d3.timeParse("%Y-%m-%d %H:%M:%S");
-export const formatClock = d3.timeFormat("%-I:%M %p");
+const formatClock12 = d3.timeFormat("%-I:%M%p");
+export const formatClock = d => formatClock12(d).toLowerCase();
 
 export const waveStartLines = [
   { x: "2024-05-26 06:00:00", y1: 101000, y2: 103500 },

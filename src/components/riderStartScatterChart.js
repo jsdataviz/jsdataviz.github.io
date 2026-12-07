@@ -81,11 +81,11 @@ export function riderStartScatterChart(data, width, {
     grid: true,
     color: colorScheme ? { scheme: colorScheme } : undefined,
     x: mobile
-      ? { label: "Rider Number" }
-      : { label: "Start Time of Day", type: "time" },
+      ? { label: "Rider number" }
+      : { label: "Start time of day", type: "time" },
     y: mobile
-      ? { label: "Start Time of Day", type: "time", reverse: true }
-      : { label: "Rider Number", grid: true },
+      ? { label: "Start time of day", type: "time", reverse: true }
+      : { label: "Rider number", grid: true },
     marks: [dot, ...rules, ...tip, ...highlight],
   });
 }

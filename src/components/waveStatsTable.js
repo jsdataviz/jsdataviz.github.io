@@ -11,7 +11,7 @@ const aggregatedHeaders = (groupLabel) => ({
   count: "Riders",
   median: "Median",
   avg: "Mean",
-  deviation: "Std. Deviation",
+  deviation: "Std. deviation",
   percentile10: "10%",
   percentile20: "20%",
   percentile30: "30%",

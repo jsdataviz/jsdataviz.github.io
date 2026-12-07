@@ -38,8 +38,8 @@ export function startTimeScatterChart(data, width, { highlightRiderNo } = {}) {
     width: width,
     marginLeft: mobile ? 22 : 60,
     grid: true,
-    y: { label: "Ride Time - inc. stops (hours)", grid: true },
-    x: { label: "Start Time of Day", type: "time" },
+    y: { label: "Ride time - inc. stops (hours)", grid: true },
+    x: { label: "Start time of day", type: "time" },
     marks: [
       Plot.dot(data, {
         x: d => parseTime(d.start_tod),
@@ -71,7 +71,10 @@ export function startTimeScatterChart(data, width, { highlightRiderNo } = {}) {
               y: "final_time_decimal",
               anchor: tipAnchor,
               dy: tipDy,
-              title: d => `You finished in ${formatRaceTime(d.final_time_decimal)} hours`,
+              title: d => {
+                const totalMins = Math.round(d.final_time_decimal * 60);
+                return `You finished in ${Math.floor(totalMins / 60)}h ${String(totalMins % 60).padStart(2, "0")}m`;
+              },
             }),
           ]
         : []),

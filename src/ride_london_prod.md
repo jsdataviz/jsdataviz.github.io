@@ -350,7 +350,7 @@ When compared to the other two events in the London Classic series, the London M
   })))
 ```
 
-It was the only event where this gender gap between participants was increasing. The London Marathon's female to male ratio of participation has been steadily rising since 2022, from 41% in 2022 to 44% in 2026.
+It was the only event where this gender gap between participants was increasing. The London Marathon's percentage of female participants has been steadily rising since 2022, from 41% in 2022 to 44% in 2026.
 
 The Swim Serpentine has performed even better, from 2022 to 2026 female participation in the event has risen from 42% to 49%.
 

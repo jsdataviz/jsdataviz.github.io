@@ -1205,7 +1205,7 @@ RideLondon's inability to find a maintainable financial model providing closed r
 
 In fact, the cancellation of RideLondon leaves England without a single closed road mass participation cycling event. English riders will now need to travel to Scotland for the Etape Caledonia or Loch Ness to take part in a cycling event without sharing the road with cars.
 
-Having ridden it myself, I hope this isn't the last we see of closed road cycling in London – but bringing it back would take a new route, new money, and a lot more women on the start line.
+Having ridden it myself, I hope this isn't the last we see of closed road cycling in London – but bringing it back would take a new route, a new source of funding, and a plan for attracting more new and female riders.
 
 <style>
 

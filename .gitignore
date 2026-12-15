@@ -12,6 +12,9 @@ Untitled.ipynb
 **/backups/
 docs/superpowers/
 
+# CV source code stays local; only the built public PDF (src/files/) is committed.
+/cv/
+
 # Local secrets - never commit API keys.
 .env
 .env.*
